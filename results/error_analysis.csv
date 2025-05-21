@@ -1,0 +1,11 @@
+sample_id,source_cell,true_label,predicted_label,is_correct,total_tokens,padding_tokens,nonpadding_tokens,unknown_tokens
+correct_1,11,1,1,1,300,0,300,16
+correct_2,11,0,0,1,300,165,135,11
+correct_3,11,1,1,1,300,0,300,15
+correct_4,11,0,0,1,300,263,37,5
+correct_5,11,1,1,1,300,77,223,19
+incorrect_1,12,1,0,0,300,226,74,1
+incorrect_2,12,1,0,0,300,271,29,2
+incorrect_3,12,1,0,0,300,262,38,4
+incorrect_4,12,1,0,0,300,183,117,11
+incorrect_5,12,0,1,0,300,271,29,0

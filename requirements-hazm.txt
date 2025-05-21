@@ -1,0 +1,3 @@
+# Optional original tokenizer backend. Install in a compatible separate environment.
+hazm>=0.10,<1
+-r requirements.txt
